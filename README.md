@@ -1,11 +1,29 @@
-# Hi there, I'm Triple T511 👋 🚀
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <img src="./assets/banner-light.svg" width="100%" alt="Tran Thanh Tam. Developer in Ho Chi Minh City." />
+</picture>
 
-- 🌱 I’m currently learning IT at 
-Cao Thang Technical College
+I'm Tam, a web developer working across everyday interfaces and interactive 3D. More at **[tam.sikido.com](https://tam.sikido.com/)**.
 
-### Languages and Tools:
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=triplet511&show_icons=true&locale=en&layout=compact" alt="triplet511"/></p>
+<!-- Bỏ comment và điền link thật nếu muốn hiện liên hệ:
+[Email](mailto:you@example.com) · [LinkedIn](https://www.linkedin.com/in/your-name) · [Facebook](https://www.facebook.com/your-name)
+-->
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=triplet511&show_icons=true&locale=en" alt="triplet511" /></p>
+### Tech stack
 
-<p><img align="center" src="http://github-readme-streak-stats.herokuapp.com?user=TripleT511&date_format=M%20j%5B%2C%20Y%5D&ring=0066FF&fire=0066FF&currStreakLabel=0066FF" alt="triplet511" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img src="./assets/stack-light.svg" width="100%" alt="Tech stack. Frontend: Vue, React, Redux, Inertia.js, Tailwind CSS, Sass. Languages: HTML5, CSS, JavaScript, TypeScript. Backend: PHP, Laravel, Firebase. Tools: Git, Docker, GitHub Actions. 3D: Three.js, WebGL. Mobile: Flutter, Dart." />
+</picture>
+
+### GitHub activity
+
+<p>
+  <img src="./profile/stats.svg" width="55.5%" alt="GitHub stats for TripleT511" />
+  <img src="./profile/top-langs.svg" width="43.2%" alt="Most used languages" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img src="./profile/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>
