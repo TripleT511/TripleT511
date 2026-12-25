@@ -19,8 +19,8 @@ I'm Tam, a web developer working across everyday interfaces and interactive 3D. 
 ### GitHub activity
 
 <p>
-  <img src="./profile/stats.svg" width="55.5%" alt="GitHub stats for TripleT511" />
-  <img src="./profile/top-langs.svg" width="43.2%" alt="Most used languages" />
+  <img src="./profile/stats.svg" width="58.8%" alt="GitHub stats for TripleT511" />
+  <img src="./profile/top-langs.svg" width="39.5%" alt="Most used languages" />
 </p>
 
 <picture>
