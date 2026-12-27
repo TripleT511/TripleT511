@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Tran Thanh Tam. Developer in Ho Chi Minh City." />
-</picture>
+<img src="./assets/banner-static.svg" width="100%" alt="Tran Thanh Tam. Developer in Ho Chi Minh City." />
 
 I'm Tam, a web developer working across everyday interfaces and interactive 3D. More at **[tam.sikido.com](https://tam.sikido.com/)**.
 
@@ -12,8 +9,8 @@ I'm Tam, a web developer working across everyday interfaces and interactive 3D. 
 ### Tech stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" width="100%" alt="Tech stack. Frontend: Vue, React, Redux, Inertia.js, Tailwind CSS, Sass. Languages: HTML5, CSS, JavaScript, TypeScript. Backend: PHP, Laravel, Firebase. Tools: Git, Docker, GitHub Actions. 3D: Three.js, WebGL. Mobile: Flutter, Dart." />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack-static.svg" />
+  <img src="./assets/stack.webp" width="100%" alt="Tech stack. Frontend: Vue, React, Redux, Inertia.js, Tailwind CSS, Sass. Languages: HTML5, CSS, JavaScript, TypeScript. Backend: PHP, Laravel, Firebase. Tools: Git, Docker, GitHub Actions. 3D: Three.js, WebGL. Mobile: Flutter, Dart." />
 </picture>
 
 ### GitHub activity
